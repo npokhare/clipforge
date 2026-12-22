@@ -1,0 +1,17 @@
+[project]
+name = "clipforge-api"
+version = "0.1.0"
+description = "ClipForge AI production studio API"
+requires-python = ">=3.9"
+dependencies = ["fastapi>=0.115,<1", "uvicorn[standard]>=0.32,<1", "pydantic-settings>=2.6,<3", "python-multipart>=0.0.20,<1", "imageio-ffmpeg>=0.5,<1"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]
+
+[tool.uv]
+package = false

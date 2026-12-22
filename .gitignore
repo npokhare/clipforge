@@ -1,0 +1,11 @@
+node_modules/
+dist/
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+*.egg-info/
+backend/.env
+backend/data/
+data/
+.env
+*.py[cod]
